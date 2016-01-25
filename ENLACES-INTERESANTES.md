@@ -7,4 +7,4 @@
 [BOOTSTRAP PARA SUBLIME TEXT](https://github.com/JasonMortonNZ/bs3-sublime-plugin)  
 [CODIGOS INTERESANTES (CODROPS)](http://tympanus.net/codrops/)  
 [GLYPHICONS BOOTSTRAP](http://getbootstrap.com/components/)  
-[SNIPPETS](http://http://bootsnipp.com/)  
+[SNIPPETS](http://bootsnipp.com/)  
