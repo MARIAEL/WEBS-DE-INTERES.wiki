@@ -6,4 +6,5 @@
 [HERRAMIENTA PARA SABER TAMAÑO APLICATIVOS](https://chrome.google.com/webstore/search/sizes)  
 [BOOTSTRAP PARA SUBLIME TEXT](https://github.com/JasonMortonNZ/bs3-sublime-plugin)  
 [CODIGOS INTERESANTES (CODROPS)](http://tympanus.net/codrops/)  
-[GLYPHICONS BOOTSTRAP](http://getbootstrap.com/components/)
+[GLYPHICONS BOOTSTRAP](http://getbootstrap.com/components/)  
+[SNIPPETS](http://http://bootsnipp.com/)  
